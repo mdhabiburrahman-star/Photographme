@@ -1,0 +1,21 @@
+{
+  "name": "photographme",
+  "private": true,
+  "description": "Photographme: photographer, travel guide and lifelong memory vault platform",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "npm run dev -w @photographme/web",
+    "build": "npm run build -w @photographme/web",
+    "start": "npm run start -w @photographme/web",
+    "lint": "npm run lint -w @photographme/web",
+    "test": "npm run test -w @photographme/core",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "check": "npm run typecheck && npm run test && npm run lint"
+  }
+}
