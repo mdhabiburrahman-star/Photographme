@@ -11,11 +11,15 @@ _Last updated: 29 December 2026_
 - The live Cloudflare deploy is wired up but **not yet live**: it waits for
   two GitHub secrets (see `DEPLOY.md`).
 
+## Live-site decision (29 Dec 2026)
+Habib decided: no "launching soon" notice. The workers.dev site runs as the
+real live site; development continues straight onto it and Habib tests
+live until the domain is bought. Pages for features not built yet keep their
+"coming soon" placeholders, so nothing pretends to work.
+
 ## Next step
 1. Habib adds the Cloudflare secrets → first live deploy.
-2. Add a "Launching soon — bookings open in 2027" notice before sharing the
-   link (bookings are not built yet). Waiting for Habib's go.
-3. Supabase project → sign-in (email + Google) → booking flow.
+2. Supabase project → sign-in (email + Google) → booking flow.
 
 ## Waiting on Habib
 - Cloudflare API token + Account ID as GitHub secrets (`DEPLOY.md`).

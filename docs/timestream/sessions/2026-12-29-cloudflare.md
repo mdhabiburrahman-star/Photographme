@@ -22,3 +22,10 @@
 - Standing rules recorded: idea check before building, ask before live
   systems, commit as Habib and push after each change, give pull and run
   commands, update the timestream at the end of every session.
+
+## Decision — run as live
+- No "launching soon" notice. The Cloudflare workers.dev site is treated as
+  the live site; every tested push goes straight to it and Habib tests live
+  until he buys the domain next month.
+- Unbuilt features (booking, sign-in, vault, studio) keep their
+  "coming soon" placeholder pages.

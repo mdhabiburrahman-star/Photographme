@@ -13,7 +13,7 @@ version deployed to the live site.
 - [x] GitHub Actions CI
 - [x] Cloudflare Workers setup and auto-deploy (waiting for secrets)
 - [x] Timestream documentation and prompt-engineer guide
-- [ ] "Launching soon" notice for the live site
+- [x] Decision: no launching-soon notice; workers.dev runs as the live test site until the domain
 - [ ] Connect Supabase; sign-in (email + Google)
 - [ ] Booking flow `/book`: package, weekend slot, people, travel,
       agreement e-signing, summary
