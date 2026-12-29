@@ -15,7 +15,7 @@ studio, travel guide with 3D map and pose coach, photographer marketplace.
 | `packages/core` | Business rules shared everywhere: packages, pricing, deposits, gallery access, refunds, weekend availability. Fully unit-tested |
 | `supabase/` | Database: SQL migrations (tables, row-level security, double-booking protection) and seed data |
 | `services/ingest` | Camera upload service (Sprint 3) |
-| `docs/` | Architecture, decisions log and development timeline |
+| `docs/` | Prompt-engineer guide, timestream (project memory), architecture and decisions |
 
 ## Run it on your PC (Windows PowerShell)
 
@@ -73,6 +73,10 @@ Secrets go in `apps/web/.env.local` (copy from `.env.example`); never commit the
 
 ## Documentation
 
+New session? Start with `docs/PROMPT_ENGINEER.md`.
+
+
 - `docs/ARCHITECTURE.md` — how the system fits together
 - `docs/decisions/` — why each major technology was chosen
-- `docs/timeline/` — what was built, session by session
+- `docs/PROMPT_ENGINEER.md` — read first in every session
+- `docs/timestream/` — status, sprints, parked ideas, deploy steps and session notes

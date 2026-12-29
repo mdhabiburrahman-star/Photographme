@@ -14,3 +14,11 @@
 ## Waiting on Habib
 - Create a Cloudflare API token and add the two secrets to GitHub.
 - Domain next month: add it to the `photographme` Worker under Custom Domains.
+
+## Later the same session — project memory set up like TheBaseHub
+- Added `docs/PROMPT_ENGINEER.md` (read first in every session) and the
+  `docs/timestream/` folder: README, STATUS, VISION, SPRINTS, PARKED, DEPLOY.
+- Moved session notes from `docs/timeline/` to `docs/timestream/sessions/`.
+- Standing rules recorded: idea check before building, ask before live
+  systems, commit as Habib and push after each change, give pull and run
+  commands, update the timestream at the end of every session.
