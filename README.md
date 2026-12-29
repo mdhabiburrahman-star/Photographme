@@ -40,7 +40,7 @@ npm install
 npm run dev
 ```
 
-Requires Node.js 20.9 or newer (`node -v`).
+Requires Node.js 20.19+ or 22.12+ (`node -v`).
 
 ## Quality checks
 
@@ -53,6 +53,17 @@ npm run check     # typecheck + tests + lint together
 ```
 
 The same checks run automatically on GitHub for every push (`.github/workflows/ci.yml`).
+
+## Live website (Cloudflare Workers)
+
+Every push to `main` is checked and then deployed to Cloudflare automatically
+(see `.github/workflows/ci.yml` and `docs/decisions/0004-cloudflare-workers.md`).
+
+Preview the Cloudflare version on your PC before pushing:
+
+```powershell
+npm run preview:cf
+```
 
 ## Database (Supabase)
 

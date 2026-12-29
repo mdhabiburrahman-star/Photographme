@@ -31,7 +31,7 @@
 | Photo storage | Cloudflare R2 | S3-compatible, cheap storage, free downloads, archive tier for old albums |
 | Payments | Stripe | Checkout for bookings, subscriptions for storage plans |
 | Upload service | Node service on Render | FTP needs an always-on server |
-| Hosting | Render (app and services), Cloudflare (domain, DNS, R2) | Same workflow as TheBaseHub; deploys from GitHub |
+| Hosting | Cloudflare Workers for the website (free plan, via vinext), Cloudflare for domain, DNS and R2; Render for always-on services | Free to start, global network, zero download fees for photos; deploys from GitHub Actions |
 
 ## Database design (Sprint 1)
 
